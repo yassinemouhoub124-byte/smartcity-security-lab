@@ -1,3 +1,5 @@
+> The complete source, documentation and `UML/` diagrams are in `smartcity-security-source.zip`.
+
 # SmartCity DigiBank Security Lab
 
 A Java coursework prototype for exploring security boundaries between a simulated banking application and smart-city services. Created for CENG 416 (Computer and Network Security).
